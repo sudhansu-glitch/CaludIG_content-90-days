@@ -1,0 +1,61 @@
+{
+  "brand": {
+    "brand_name": "TechVibe",
+    "industry": "EdTech",
+    "urls": ["https://techvibe.example.com"],
+    "target_audience": "College students and young professionals aged 18-28 interested in tech skills",
+    "brand_voice": "Witty, Gen-Z friendly, informative but never boring. Uses pop culture references.",
+    "content_pillars": [
+      "Educational (Tech tips & tutorials)",
+      "Behind-the-scenes (Team life & culture)",
+      "Product showcases",
+      "Student success stories",
+      "Industry trends & memes"
+    ],
+    "hashtag_strategy": "Mix of branded (#TechVibeLife #LearnWithTV), niche (#CodingTips #TechCareer), and trending tags",
+    "visual_style_notes": "Bold colors (electric blue, neon green), modern minimalist layouts, dark mode aesthetic for tech content",
+    "cta_strategy": "Soft CTAs for educational content, direct CTAs for product posts. Always include link-in-bio reference for Instagram.",
+    "competitor_urls": []
+  },
+  "platforms": [
+    {
+      "platform": "instagram",
+      "posts_per_week": 5,
+      "content_types": ["reel", "carousel", "story", "static_post"]
+    },
+    {
+      "platform": "linkedin",
+      "posts_per_week": 3,
+      "content_types": ["text_post", "article", "document_post"]
+    },
+    {
+      "platform": "twitter",
+      "posts_per_week": 7,
+      "content_types": ["tweet", "thread"]
+    },
+    {
+      "platform": "youtube",
+      "posts_per_week": 2,
+      "content_types": ["long_video", "short"]
+    }
+  ],
+  "language": "hinglish",
+  "start_date": "2026-02-09",
+  "duration_days": 90,
+  "repurpose_content": true,
+  "festivals": [
+    "Maha Shivaratri",
+    "Holi",
+    "Ugadi",
+    "Ram Navami",
+    "Baisakhi",
+    "Easter"
+  ],
+  "special_campaigns": [
+    "Spring Learning Sprint (March)",
+    "Code-a-thon Week (April)"
+  ],
+  "output_format": "excel",
+  "output_content": "full",
+  "kpi_targets": "10% engagement rate on Instagram, 5% on LinkedIn, 500 new YouTube subscribers/month"
+}
